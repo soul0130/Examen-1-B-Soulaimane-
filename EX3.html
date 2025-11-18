@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Portal - Agencia de Viajes</title>
+    <style>
+        :root {
+            --color-fondo: #F4F9FF;
+            --color-contraste: #0646e7;            
+        }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: var(--color-fondo);
+            color: #050505;
+        }
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 40px;
+            background: #fbff00;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        nav img {
+            height: 70px;
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+        nav ul li a {
+            text-decoration: none;
+            font-size: 18px;
+            color: var(--color-contraste);
+            font-weight: bold;
+        }
+        nav ul li a:hover {
+            color: #000000;
+            transform: scale(1.1);
+            transition: 0.3s;
+        }
+        .hero {
+            display: flex;
+            align-items: center;
+            padding: 60px;
+            gap: 40px;
+        }
+        .hero img {
+            width: 50%;
+            border-radius: 15px;
+        }
+        .hero-text {
+            width: 50%;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 28px;
+            margin-top: 40px;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            padding: 40px;
+        }
+        .gallery img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 12px;
+            transition: transform 0.5s;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+        .ofertas-table {
+            width: 90%;
+            margin: 0 auto;
+            border-collapse: collapse;
+            background: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .ofertas-table th {
+            background: var(--color-contraste);
+            color: white;
+            padding: 12px;
+        }
+        .ofertas-table td {
+            padding: 12px;
+            border-bottom: 2px solid var(--color-contraste);
+        }
+        .ofertas-table tr:hover {
+            background-color: #f0f0f0;
+        }
+        .reviews {
+            padding: 40px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        .review-box {
+            background: white;
+            padding: 15px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        .review-box img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin-bottom: 10px;
+        }
+        footer {
+            background: #e2ed05;
+            color: rgb(0, 0, 0);
+            padding: 40px;
+            display: flex;
+            justify-content: space-between;
+        }
+        footer img {
+            height: 70px;
+        }
+        footer ul li a {
+            color: rgb(13, 0, 255);
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- == NAVEGACION == -->
+    <nav>
+        <img src="C:\Users\soull\OneDrive\Bureau\logo.png" alt="Travel Portal">
+        <ul>
+            <li><a href="C:\Users\soull\Downloads\Formulario2.png">Inicio</a></li>
+            <li><a href="#">Vuelos</a></li>
+            <li><a href="#">Hoteles</a></li>
+            <li><a href="C:\Users\soull\Downloads\Formulario1.png">Contacto</a></li>
+        </ul>
+    </nav>
+    <!-- == HERO == -->
+    <div class="hero">
+        <img src="C:\Users\soull\OneDrive\Bureau\imagen02.jpg" alt="Destino de playa">
+        <div class="hero-text">
+            <h1>Explora el mundo con Travel Portal</h1>
+            <p>Los mejores destinos, los mejores precios y experiencias unicas. Tu aventura comienza aqui.</p>
+        </div>
+    </div>
+    <!-- == GALERIA == -->
+    <h2 class="section-title">Nuestros Servicios</h2>
+<div class="gallery">
+    <img src="C:\Users\soull\OneDrive\Bureau\imagen05.jpg" alt="Catedral costera">
+    <img src="C:\Users\soull\OneDrive\Bureau\imagen01.jpg" alt="Valle montanoso con estatua">
+    <img src="C:\Users\soull\OneDrive\Bureau\imagen02.jpg" alt="Playa tropical">
+    <img src="C:\Users\soull\OneDrive\Bureau\imagen01.jpg" alt="Ciudades europeas">
+</div>
+    <!-- == TABLA DE PRECIOS == -->
+    <h2 class="section-title">ultimas Ofertas de Paquetes Turisticos</h2>
+    <table class="ofertas-table">
+        <thead>
+            <tr>
+                <th>Servicio</th>
+                <th>Descripcion</th>
+                <th>Duracion</th>
+                <th>Incluye</th>
+                <th>Precio Desde</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Paquetes Turisticos Completos</td>
+                <td>Viajes con vuelos, hoteles, traslados y actividades todo incluido.</td>
+                <td>5-10 dias</td>
+                <td>Vuelo + Hotel + Traslados + Actividades</td>
+                <td>€799</td>
+            </tr>
+            <tr>
+                <td>Viajes Personalizados</td>
+                <td>Planificacion a medida: cultura, playa, aventura, gastronomia.</td>
+                <td>A eleccion</td>
+                <td>Planificacion + Hoteles + Actividades</td>
+                <td>€150 (planificacion)</td>
+            </tr>
+            <tr>
+                <td>Asesoria y Gestion de Reservas</td>
+                <td>Te ayudamos a encontrar vuelos, hoteles y experiencias.</td>
+                <td>Servicio continuo</td>
+                <td>Busqueda + reservas + acompanamiento</td>
+                <td>€49</td>
+            </tr>
+            <tr>
+                <td>Escapadas de Fin de Semana</td>
+                <td>Ciudades europeas, spas, naturaleza o playas cercanas.</td>
+                <td>2-3 dias</td>
+                <td>Hotel + vuelo o tren + guia</td>
+                <td>€199</td>
+            </tr>
+            <tr>
+                <td>Viajes en Grupo</td>
+                <td>Viajes organizados para familias, empresas o amigos.</td>
+                <td>4-12 dias</td>
+                <td>Guia + alojamiento + actividades</td>
+                <td>€699</td>
+            </tr>
+        </tbody>
+    </table>
+    <!-- == RESENAS == -->
+    <h2 class="section-title">Valoraciones de Clientes</h2>
+    <div class="reviews">
+        <div class="review-box">
+            <img src="C:\Users\soull\OneDrive\Bureau\imagen05.jpg">
+            <p>"Excelente servicio, un viaje perfecto."</p>
+        </div>
+        <div class="review-box">
+            <img src="C:\Users\soull\OneDrive\Bureau\imagen06.jpg">
+            <p>"Muy buena atencion. Lo recomiendo."</p>
+        </div>
+        <div class="review-box">
+            <img src="C:\Users\soull\OneDrive\Bureau\imagen03.jpg">
+            <p>"Una experiencia inolvidable con Travel Portal."</p>
+        </div>
+    </div>
+    <!-- == FOOTER == -->
+    <footer>
+        <div>
+            <img src="C:\Users\soull\OneDrive\Bureau\logo.png" alt="Travel Portal">
+        </div>
+        <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">YouTube</a></li>
+            <li><a href="#">TikTok</a></li>
+        </ul>
+    </footer>
+</body>
+</html>
